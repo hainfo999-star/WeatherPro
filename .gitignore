@@ -1,0 +1,17 @@
+# Private configuration
+/config/config.php
+
+# Environment files
+.env
+.env.*
+
+# Dependencies
+/vendor/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
