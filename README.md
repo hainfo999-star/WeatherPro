@@ -70,3 +70,9 @@ GitHub: [@hainfo999-star](https://github.com/hainfo999-star)
 ## License
 
 This project is available for learning and portfolio purposes.
+
+## Screenshots
+
+### Weather Dashboard
+
+![WeatherPro Dashboard](screenshots/weatherpro-dashboard.png)
